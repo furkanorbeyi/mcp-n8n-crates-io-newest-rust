@@ -36,38 +36,38 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
 ## 3. Sample Live JSON Output
 ```json
 {
-  "id": "uftp",
-  "name": "uftp",
-  "updated_at": "2026-11-28T11:30:30.557250Z",
+  "id": "mc-bridge",
+  "name": "mc-bridge",
+  "updated_at": "2026-11-29T14:32:18.683200Z",
   "versions": null,
   "keywords": null,
   "categories": null,
   "badges": [],
-  "created_at": "2026-11-28T11:30:30.557250Z",
+  "created_at": "2026-11-29T14:32:18.683200Z",
   "downloads": 0,
   "recent_downloads": 0,
-  "default_version": "0.0.0",
+  "default_version": "0.1.0",
   "num_versions": 1,
   "yanked": false,
-  "max_version": "0.0.0",
-  "newest_version": "0.0.0",
-  "max_stable_version": "0.0.0",
-  "description": "USEF Flex Trading Protocol (UFTP, LF Energy Shapeshifter) in Rust: messages, signing and flows between DSOs and aggregators. Not the UDP multicast file-transfer tool.",
+  "max_version": "0.1.0",
+  "newest_version": "0.1.0",
+  "max_stable_version": "0.1.0",
+  "description": "Minecraft facade for native code running inside a Java 21 JVM on Windows x64",
   "homepage": null,
   "documentation": null,
-  "repository": "https://github.com/hupe1980/uftp",
+  "repository": "https://github.com/Sol1de/mc-bridge",
   "links": {
-    "version_downloads": "/api/v1/crates/uftp/downloads",
-    "versions": "/api/v1/crates/uftp/versions",
-    "owners": "/api/v1/crates/uftp/owners",
-    "owner_team": "/api/v1/crates/uftp/owner_team",
-    "owner_user": "/api/v1/crates/uftp/owner_user",
-    "reverse_dependencies": "/api/v1/crates/uftp/reverse_dependencies"
+    "version_downloads": "/api/v1/crates/mc-bridge/downloads",
+    "versions": "/api/v1/crates/mc-bridge/versions",
+    "owners": "/api/v1/crates/mc-bridge/owners",
+    "owner_team": "/api/v1/crates/mc-bridge/owner_team",
+    "owner_user": "/api/v1/crates/mc-bridge/owner_user",
+    "reverse_dependencies": "/api/v1/crates/mc-bridge/reverse_dependencies"
   },
   "exact_match": false,
   "trustpub_only": false,
   "_sourceUrl": "https://crates.io/api/v1/crates?sort=new&per_page=25",
-  "_extractedAt": "2026-11-28T11:32:31.401Z"
+  "_extractedAt": "2026-11-29T14:33:25.913Z"
 }
 ```
 
